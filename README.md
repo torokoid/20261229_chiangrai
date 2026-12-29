@@ -184,7 +184,7 @@ p.note { display: none; }
 
 <div class="media-container">
 
-<h2><span class="yellow">2026/Dec/27日、夜半過ぎに東の空からお月様が昇りました</span></h2>
+<h2><span class="yellow">2026/Dec/27日、夜半過ぎに東の空からお月様が昇りました<br>月齢は18.0日</span></h2>
 <a href="20261229_00001.jpeg" target="_blank"><img src="20261229_00001.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">28日の朝、いつもの濃霧で朝日が差し込まず、ワンコも元気なし</span></h2>
